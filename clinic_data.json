@@ -1,0 +1,65 @@
+{
+  "clinic_name": "CareWell Clinic",
+  "intro": "CareWell Clinic is open Monday to Saturday, 9:00 AM to 7:00 PM. Closed on Sundays and public holidays. Address: 12 Beach Road, Chennai. Phone: 044-5550-1234.",
+  "doctors": [
+    {
+      "id": "D101",
+      "name": "Dr. Anita Rao",
+      "specialty": "General Physician",
+      "fee": 500,
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      "slots": ["10:00", "10:30", "11:00", "11:30", "12:00", "15:00", "15:30", "16:00"],
+      "details": "Treats fever, cold, infections, diabetes and blood pressure follow-ups, and general health check-ups."
+    },
+    {
+      "id": "D102",
+      "name": "Dr. Karthik Menon",
+      "specialty": "Dentist",
+      "fee": 600,
+      "days": ["Mon", "Wed", "Fri", "Sat"],
+      "slots": ["09:30", "10:00", "10:30", "11:00", "14:00", "14:30", "15:00"],
+      "details": "Dental check-ups, cleaning, fillings, root canal treatment and tooth extraction."
+    },
+    {
+      "id": "D103",
+      "name": "Dr. Meera Iyer",
+      "specialty": "Dermatologist",
+      "fee": 700,
+      "days": ["Tue", "Thu", "Sat"],
+      "slots": ["11:00", "11:30", "12:00", "16:00", "16:30", "17:00"],
+      "details": "Skin allergies, acne, hair fall, fungal infections and pigmentation."
+    },
+    {
+      "id": "D104",
+      "name": "Dr. Suresh Babu",
+      "specialty": "Pediatrician",
+      "fee": 550,
+      "days": ["Mon", "Tue", "Thu", "Fri"],
+      "slots": ["09:00", "09:30", "10:00", "10:30", "17:00", "17:30", "18:00"],
+      "details": "Child health care for ages 0 to 14: vaccinations, growth checks, fever and common childhood illness."
+    },
+    {
+      "id": "D105",
+      "name": "Dr. Farah Khan",
+      "specialty": "Orthopedic",
+      "fee": 800,
+      "days": ["Mon", "Wed", "Sat"],
+      "slots": ["14:00", "14:30", "15:00", "15:30", "16:00"],
+      "details": "Bone, joint and back pain, sports injuries, fractures follow-up and physiotherapy advice."
+    }
+  ],
+  "services": [
+    {"name": "Complete Blood Count (CBC)", "price": 350, "details": "Results in 1 day. Fasting not required."},
+    {"name": "Fasting Blood Sugar", "price": 120, "details": "8 hours fasting required. Results the same day."},
+    {"name": "X-Ray", "price": 600, "details": "Any single body part. Report in 2 hours."},
+    {"name": "Full Body Health Check", "price": 2999, "details": "30+ tests including blood, urine, ECG and doctor consultation. Takes about 3 hours. 10 hours fasting required."},
+    {"name": "Vaccination", "price": 400, "details": "Common adult and child vaccines. Price varies by vaccine; staff will confirm at the clinic."}
+  ],
+  "policies": [
+    {"title": "Cancellation", "text": "Appointments can be cancelled free of charge up to 2 hours before the slot. Later cancellations lose 50 percent of the consultation fee."},
+    {"title": "Rescheduling", "text": "To reschedule, cancel the old appointment and book a new slot. A booked slot cannot be double booked."},
+    {"title": "Payment", "text": "Pay at the clinic by cash, UPI or card after the consultation. No advance payment is needed to book."},
+    {"title": "What to bring", "text": "Bring a photo ID and any previous prescriptions or reports. Arrive 10 minutes early for your first visit."},
+    {"title": "Emergencies", "text": "CareWell Clinic does not handle emergencies. For chest pain, severe bleeding, breathing difficulty or accidents, call 108 or go to the nearest hospital emergency room."}
+  ]
+}

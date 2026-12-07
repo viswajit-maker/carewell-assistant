@@ -1,0 +1,8 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+appointments.xlsx
+clinic_knowledge.pdf
+chroma_db/
